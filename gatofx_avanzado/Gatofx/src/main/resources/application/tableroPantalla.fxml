@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="400.0" style="-fx-border-color: transparent; -fx-region-border: blue;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TableroController">
+   <cursor>
+      <Cursor fx:constant="DEFAULT" />
+   </cursor>
+   <Label fx:id="labelCierre" alignment="CENTER" contentDisplay="CENTER" layoutX="381.0" layoutY="14.0" onMouseClicked="#cerrar" onMouseEntered="#entrarRaton" onMouseExited="#salirRaton" text="X">
+      <cursor>
+         <Cursor fx:constant="HAND" />
+      </cursor>
+      <font>
+         <Font size="18.0" />
+      </font>
+   </Label>
+   <ImageView fx:id="imagenXJugador" fitHeight="50.0" fitWidth="50.0" layoutX="75.0" layoutY="50.0" pickOnBounds="true" preserveRatio="true">
+      <Image url="@../Images/JugadorEquis.png" />
+   </ImageView>
+   <ImageView fx:id="imagenOJugador" fitHeight="50.0" fitWidth="50.0" layoutX="275.0" layoutY="50.0" pickOnBounds="true" preserveRatio="true">
+      <Image url="@../Images/JugadorCirculo.png" />
+   </ImageView>
+   <Label fx:id="labelNombreJugadorUno" alignment="CENTER" layoutX="55.0" layoutY="100.0" prefWidth="90.0" text="NAME">
+      <font>
+         <Font size="12.0" />
+      </font>
+   </Label>
+   <Label fx:id="labelNombreJugadorDos" alignment="CENTER" layoutX="255.0" layoutY="100.0" prefWidth="90.0" text="NAME">
+      <font>
+         <Font size="12.0" />
+      </font>
+   </Label>
+   <Label fx:id="labelPuntajeJugadorUno" alignment="CENTER" layoutX="130.0" layoutY="50.0" prefHeight="60.0" prefWidth="60.0" text="0">
+      <font>
+         <Font size="36.0" />
+      </font>
+   </Label>
+   <Label fx:id="labelPuntajeJugadorDos" alignment="CENTER" layoutX="210.0" layoutY="50.0" prefHeight="60.0" prefWidth="60.0" text="0">
+      <font>
+         <Font size="36.0" />
+      </font>
+   </Label>
+   <Label alignment="CENTER" layoutX="190.0" layoutY="50.0" prefHeight="60.0" prefWidth="20.0" text="-">
+      <font>
+         <Font size="36.0" />
+      </font>
+   </Label>
+   <GridPane fx:id="gridTablero" alignment="CENTER" gridLinesVisible="true" hgap="10.0" layoutX="50.0" layoutY="120.0" minHeight="300.0" prefWidth="300.0" style="-fx-border-color: transparent; -fx-border-width: 0;" vgap="10.0">
+      <columnConstraints>
+         <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+      </columnConstraints>
+      <rowConstraints>
+         <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+         <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+         <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+      </rowConstraints>
+      <cursor>
+         <Cursor fx:constant="CROSSHAIR" />
+      </cursor>
+   </GridPane>
+   <Label fx:id="labelTurno" alignment="CENTER" contentDisplay="CENTER" layoutX="50.0" layoutY="420.0" prefHeight="60.0" prefWidth="300.0" text="Turno:">
+      <font>
+         <Font size="36.0" />
+      </font>
+   </Label>
+   <Button fx:id="botonJugarDeNuevo" layoutX="145.0" layoutY="468.0" mnemonicParsing="false" onAction="#jugarDeNuevo" style="-fx-background-color: mediumpurple;" text="Empezar juego nuevo" />
+   <Button fx:id="btnMenuPrincipal" layoutX="20.0" layoutY="468.0" mnemonicParsing="false" onAction="#regresarMenu" style="-fx-background-color: mediumpurple;" text="Menu Principal" />
+   <Button fx:id="btnReiniciarJuego" layoutX="315.0" layoutY="468.0" mnemonicParsing="false" onAction="#reiniciarJuego" style="-fx-background-color: mediumpurple;" text="Reiniciar" />
+   <Button fx:id="btnGuardarPartida" layoutX="170.0" layoutY="15.0" mnemonicParsing="false" onAction="#guardarPartida" style="-fx-background-color: mediumpurple;" text="Guardar" />
+</AnchorPane>

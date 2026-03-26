@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="350.0" prefWidth="420.0" style="-fx-background-color: white; -fx-border-color: transparent;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AuxiliarController">
+   <children>
+      <Pane fx:id="panelFondo" prefHeight="350.0" prefWidth="420.0" style="-fx-background-color: white;">
+         <children>
+            <Label fx:id="etiquetaCerrar" alignment="CENTER" contentDisplay="CENTER" layoutX="401.0" layoutY="14.0" onMouseClicked="#cerrarAplicacion" onMouseEntered="#entradaMouseCerrar" onMouseExited="#salidaMouseCerrar" text="X">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="titulo" alignment="CENTER" contentDisplay="CENTER" layoutX="0.0" layoutY="30.0" prefHeight="60.0" prefWidth="420.0" style="-fx-text-fill: #008dff;" text="TicTacToe">
+               <font>
+                  <Font name="Times New Roman" size="48.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="vistaImagenJugador" fitHeight="100.0" fitWidth="100.0" layoutX="40.0" layoutY="120.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/JugadorEquis.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="etiquetaVs" alignment="CENTER" contentDisplay="CENTER" layoutX="180.0" layoutY="150.0" prefHeight="40.0" prefWidth="60.0" text="VS">
+               <font>
+                  <Font size="30.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="vistaImagenComputadora" fitHeight="100.0" fitWidth="100.0" layoutX="270.0" layoutY="120.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/JugadorAuxillar.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="etiquetaNombreJugador" alignment="CENTER" contentDisplay="CENTER" layoutX="10.0" layoutY="230.0" prefHeight="30.0" prefWidth="160.0" text="Jugador">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="etiquetaComputadora" alignment="CENTER" contentDisplay="CENTER" layoutX="240.0" layoutY="230.0" prefHeight="30.0" prefWidth="160.0" text="Computadora">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="vistaSeleccionSimbolo" fitHeight="40.0" fitWidth="40.0" layoutX="70.0" layoutY="270.0" onMouseClicked="#cambiarSimbolo" pickOnBounds="true" preserveRatio="true">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+               <image>
+                  <Image url="@../Images/Equis.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="vistaSimboloComputadora" fitHeight="40.0" fitWidth="40.0" layoutX="300.0" layoutY="270.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/Circulo.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="botonComenzarJuego" layoutX="160.0" layoutY="310.0" mnemonicParsing="false" onAction="#iniciarJuegoVsComputadora" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #ADD8E6;" text="Comenzar">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
